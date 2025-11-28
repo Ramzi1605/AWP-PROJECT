@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #b9b9b9;
+}
+
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+form {
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #aaa;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 5px;
+    border: 1px solid #666;
+    border-radius: 3px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: -3px;
+    margin-bottom: 8px;
+}
+
+#successMsg {
+    text-align: center;
+    color: green;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 90%;
+    background: white;
+    box-shadow: 0 0 10px #999;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 8px;
+    text-align: center;
+}

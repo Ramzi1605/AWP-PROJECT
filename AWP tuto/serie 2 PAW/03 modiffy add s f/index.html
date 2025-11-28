@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EXO 3 – Add Student and Insert to Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="title">EXERCICE 3 – Add Student to Attendance Table</h2>
+
+<!-- ---------------- FORM ---------------- -->
+<form id="studentForm">
+
+    <label>Student ID:</label>
+    <input type="text" id="studentId">
+    <p class="error" id="idError"></p>
+
+    <label>Last Name:</label>
+    <input type="text" id="lastName">
+    <p class="error" id="lastError"></p>
+
+    <label>First Name:</label>
+    <input type="text" id="firstName">
+    <p class="error" id="firstError"></p>
+
+    <label>Email:</label>
+    <input type="text" id="email">
+    <p class="error" id="emailError"></p>
+
+    <button type="submit">Add Student</button>
+
+</form>
+
+<p id="successMsg"></p>
+
+<!-- ---------------- TABLE ---------------- -->
+<table id="attendanceTable">
+    <tr>
+        <th>ID</th>
+        <th>Last Name</th>
+        <th>First Name</th>
+
+        <th>S1</th><th>S2</th><th>S3</th>
+        <th>S4</th><th>S5</th><th>S6</th>
+
+        <th>P1</th><th>P2</th><th>P3</th>
+        <th>P4</th><th>P5</th><th>P6</th>
+
+        <th>Absences</th>
+        <th>Participations</th>
+    </tr>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>

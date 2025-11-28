@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #b9b9b9;
+}
+
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 0 10px #aaa;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: center;
+}
+
+.green {
+    background-color: #b6ffb6;
+}
+
+.yellow {
+    background-color: #fff6a3;
+}
+
+.red {
+    background-color: #ffb3b3;
+}

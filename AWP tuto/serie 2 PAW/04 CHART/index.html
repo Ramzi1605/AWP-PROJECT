@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EXO 4 – Attendance Report</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!--  Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h2 class="title">EXERCICE 4 – Attendance Report</h2>
+
+<table id="attendanceTable">
+    <tr>
+        <th>Name</th>
+        <th>S1</th><th>S2</th><th>S3</th>
+        <th>S4</th><th>S5</th><th>S6</th>
+
+        <th>P1</th><th>P2</th><th>P3</th>
+        <th>P4</th><th>P5</th><th>P6</th>
+    </tr>
+
+    <tr>
+        <td>Ahmed</td>
+        <td>✓</td><td></td><td>✓</td>
+        <td>✓</td><td></td><td></td>
+
+        <td>✓</td><td></td><td>✓</td>
+        <td></td><td>✓</td><td></td>
+    </tr>
+
+    <tr>
+        <td>Yacine</td>
+        <td>✓</td><td>✓</td><td>✓</td>
+        <td></td><td>✓</td><td>✓</td>
+
+        <td>✓</td><td>✓</td><td></td>
+        <td>✓</td><td>✓</td><td></td>
+    </tr>
+
+    <tr>
+        <td>Houcine</td>
+        <td></td><td>✓</td><td></td>
+        <td>✓</td><td></td><td>✓</td>
+
+        <td></td><td>✓</td><td></td>
+        <td></td><td>✓</td><td></td>
+    </tr>
+</table>
+
+<button id="reportBtn">Show Report</button>
+
+<div id="reportSection">
+    <h3>Report</h3>
+    <p id="totalStudents"></p>
+    <p id="presentCount"></p>
+    <p id="participationCount"></p>
+</div>
+
+<canvas id="attendanceChart" width="400" height="150"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>

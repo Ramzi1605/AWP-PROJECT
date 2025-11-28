@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eeeeee;
+}
+
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px #999;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 8px;
+    text-align: center;
+}
+
+.hoverRow {
+    background-color: #d0f0ff !important;
+}

@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #b9b9b9;
+}
+
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+table {
+    margin: 20px auto;
+    width: 90%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px #999;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 7px;
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 20px;
+    font-size: 16px;
+}
+
+#reportSection {
+    width: 60%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #aaa;
+    display: none;
+}
+
+#attendanceChart {
+    display: block;
+    margin: 30px auto;
+}
